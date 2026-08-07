@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full Stack Developer focused on building scalable and user-friendly web applications.<br><br>I enjoy building solving real-world problems. Currently exploring, open source contributions, system design, backend engineering, and real-time collaborative applications.<br><br>Currently learning:<br>• Advanced React<br>• System Design<br>• Data Structures & Algorithms<br><br>Tech Stack:<br>JavaScript • React • Node.js • Express • MongoDB • Git • REST APIs<br><br>"Always learning. Always building."
+Hello! I am Sayoni a Full Stack Developer focused on building scalable and user-friendly web applications.<br><br>I enjoy building solving real-world problems. Currently exploring, open source contributions, system design, backend engineering, and real-time collaborative applications.<br><br>Currently learning:<br>• Advanced React<br>• System Design<br>• Data Structures & Algorithms<br><br>Tech Stack:<br>JavaScript • React • Node.js • Express • MongoDB • Git • REST APIs • Next.js<br><br>"Building To Make A Change"
 
 
 ## 🌐 Socials:
